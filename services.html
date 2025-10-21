@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>our SERVICES</title>
+</head>
+<style>
+    *{
+       
+        font-family: sans-serif;
+        margin: 0;padding: 0;
+        box-sizing: border-box;
+        outline: none;border: none;
+        text-decoration: none;
+        text-transform: capitalize;
+        transition: linear;
+    }
+    .cotainer{
+        background: linear-gradient(45deg,blue,red);
+    }
+    .cotainer h1{
+        text-align: center;
+        padding-bottom: 15px;
+        color: white;
+        text-shadow: 0 5px 10px rgb(22, 19, 19);
+        font-size: 50px;
+    }
+    .cotainer .box-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit,minmax(350px,1fr));
+        gap: 15px;
+    }
+    .cotainer .box-container .box{
+        box-shadow: 0 5px 10px black;
+        border-radius: 5px;
+        background: white;
+        text-align: center;
+        padding: 30px 20px;
+    }
+    .cotainer .box-container .box img{
+        height: 80px;
+
+    }
+   h3{
+        color: rgb(37, 34, 32);
+        font-size: 22px;
+        padding: 10px;
+    }
+   p{
+        color: rgb(83, 45, 27);
+        font-size: 15px;
+        line-height: 1.8;
+       
+    }
+    .btn{
+        margin-top: 10px;
+        display: inline-block;
+        background: black;
+        font-size: 17px;
+        border-radius: 5px;
+        padding: 8px 25px;
+    }
+    .cotainer,.box-container,.box,.btn:hover{
+        letter-spacing:1px ;
+       
+    }
+    .cotainer,.box-container,.box:hover{
+        box-shadow: 0 10px 15px rgba(0, 0,0,.3);
+        transform: scale(1.03);
+       
+    }
+    .box:hover{
+        background-color: rgb(58, 58, 58);
+        
+    }
+    
+      
+
+    @media(max-width:768px){
+        .cotainer{
+            padding: 20px;
+        }
+    }
+    body{
+        background-color: red;
+    }
+    button{
+        display: block;
+        margin-left: 100px;
+       padding-top: 20px;
+       padding-left: 20px;
+       padding-right: 20px;
+       border-radius: 10px;
+       background-color: orangered;
+       font-size: 20px;
+       color: white;
+       border: 2px,solid white;
+       box-shadow:10px 3px 23px rgb(0, 255, 55);
+    }
+    button:hover{
+        background: white;
+        color: red;
+       border: 2px,solid red;
+    }
+</style>
+<body>
+   
+    <div class="cotainer">
+        
+        <a href="index.html"><button>home</button></a> <h1>OUR SERVICES</h1>
+    <div class="box-container">
+        <div class="box">
+            <img src="download (7).jpeg" alt="" srcset="">
+            <h3>HTML5</h3>
+            <p>this is a html book. html is feature of website</p>
+            <a href="404.html" class="btn">read more</a>
+
+        </div>
+        <div class="box">
+            <img src="download.png" alt="" srcset="">
+            <h3>CSS</h3>
+            <p>this is css book.css is style sheed of html in website</p>
+            <a href="404.html" class="btn">read more</a>
+
+        </div>
+        <div class="box">
+            <img src="images (3).png" alt="" srcset="">
+            <h3>JS</h3>
+            <p>this is a js book. js is respond and action of website</p>
+            <a href="404.html" class="btn">read more</a>
+
+        </div>
+        <div class="box">
+            <img src="images (5).png" alt="" srcset="">
+            <h3>POWERPOINT</h3>
+            <p>this is a microsoft powerpoint book. powerpoint is a place use to write a presantation decoment</p>
+            <a href="404.html" class="btn">read more</a>
+
+        </div>
+        <div class="box">
+            <img src="images (10).jpeg" alt="" srcset="">
+            <h3>WORD</h3>
+            <p>this is a microsoft word book. ms word is a place use to write a  decoment</p>
+            <a href="404.html" class="btn">read more</a>
+
+        </div>
+        <div class="box">
+            <img src="images (7).png" alt="" srcset="">
+            <h3>EXCEL</h3>
+            <p>this is a microsoft excel book. excel is a place use to write a  decoment in a table</p>
+            <a href="404.html" class="btn">read more</a>
+
+        </div>
+    </div>
+</div>
+</body>
+</html>
